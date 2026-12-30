@@ -9,7 +9,7 @@
 - **Интеграции:** REST API, SOAP, Swagger/OpenAPI, JSON, YAML, XML/XSD, Postman
 - **Данные:** SQL, PostgreSQL, DBeaver, Tableau, Apify
 - **Инструменты:** Draw.io, Miro, Figma
-- **Подходы:** Agile / Scrum / Kanban
+- **Подходы:** Agile / Scrum / Kanban / SDLC
 
 ## Портфолио
 Основные кейсы: [system-analysis-portfolio](https://drive.google.com/drive/folders/1oB8sKHTUoXFxuvQeL2awlD9l32XgTNvp?usp=sharing)
