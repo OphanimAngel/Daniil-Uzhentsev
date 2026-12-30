@@ -12,7 +12,7 @@
 - **Подходы:** Agile / Scrum / Kanban / SDLC
 
 ## Портфолио
-Основные кейсы: [system-analysis-portfolio](https://github.com/<OphanimAngel>/system-analysis-portfolio)
+Основные кейсы: [system-analysis-portfolio](https://github.com/OphanimAngel/system-analysis-portfolio)
 
 - **Stets Home** — умный дом: C4, DFD, ER 3НФ, OpenAPI, User Story Map (30 US: 25 MVP + 5 бэклог), ПМИ
 - **Otium** — стриминговый сервис: доработка API, XSD, тикеты на разработку
