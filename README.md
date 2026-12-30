@@ -23,4 +23,4 @@
 ## Контакты
 - Email: daniil.uzhentsev@yandex.ru
 - Telegram: https://t.me/p3310
-- Google Drive (PDF/исходники): <вставь ссылку на корневую папку Портфолио>
+- Google Drive (PDF/исходники): <https://drive.google.com/drive/folders/1oB8sKHTUoXFxuvQeL2awlD9l32XgTNvp?usp=sharing>
