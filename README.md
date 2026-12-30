@@ -12,7 +12,7 @@
 - **Подходы:** Agile / Scrum / Kanban
 
 ## Портфолио
-Основные кейсы: [system-analysis-portfolio](https://github.com/<username>/system-analysis-portfolio)
+Основные кейсы: [system-analysis-portfolio](https://drive.google.com/drive/folders/1oB8sKHTUoXFxuvQeL2awlD9l32XgTNvp?usp=sharing)
 
 - **Stets Home** — умный дом: C4, DFD, ER 3НФ, OpenAPI, User Story Map (30 US: 25 MVP + 5 бэклог), ПМИ
 - **Otium** — стриминговый сервис: доработка API, XSD, тикеты на разработку
